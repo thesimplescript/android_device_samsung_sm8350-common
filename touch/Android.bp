@@ -13,7 +13,7 @@
 // limitations under the License.
 
 cc_binary {
-    name: "vendor.lineage.touch@1.0-service.samsung_sm8350",
+    name: "vendor.lineage.touch-service.samsung_sm8350",
     init_rc: ["vendor.lineage.touch@1.0-service.samsung_sm8350.rc"],
     defaults: ["hidl_defaults"],
     relative_install_path: "hw",
@@ -31,6 +31,6 @@ cc_binary {
         "libbinder",
         "libhidlbase",
         "libutils",
-        "vendor.lineage.touch@1.0",
+        "vendor.lineage.touch-V1-ndk",
     ],
 }
